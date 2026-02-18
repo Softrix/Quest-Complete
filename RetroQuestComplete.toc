@@ -1,0 +1,23 @@
+## Interface: 11508, 20505, 50503, 120001
+## Title: Carbonite Retro Quest Complete
+## Notes: Simple addon to play the Quest Complete sound originally found in the old Carbnonite addon when you complete a quest. 
+## Author: Codermik
+## Version: 1.0.0
+## SavedVariables:
+
+Locales\enUS.lua
+Locales\enGB.lua
+Locales\enCN.lua
+Locales\deDE.lua
+Locales\esES.lua
+Locales\esMX.lua
+Locales\frFR.lua
+Locales\itIT.lua
+Locales\jaJP.lua
+Locales\koKR.lua
+Locales\ptBR.lua
+Locales\ptPT.lua
+Locales\ruRU.lua
+Locales\zhCN.lua
+Locales\zhTW.lua
+Core.lua
